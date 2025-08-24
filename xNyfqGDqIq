@@ -1,0 +1,16 @@
+from random import randint
+
+numbers = [randint(1, 100) for _ in range(10)]
+print(numbers)
+
+total = sum(numbers)
+print("Total:", total)
+
+max_num = max(numbers)
+print("Max number:", max_num)
+
+min_num = min(numbers)
+print("Min number:", min_num)
+
+average = total / len(numbers)
+print("Average:", average)
